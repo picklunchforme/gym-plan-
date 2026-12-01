@@ -1,3 +1,4 @@
+[gym-plan-tracker madrahym.html](https://github.com/user-attachments/files/35657493/gym-plan-tracker.madrahym.html)
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -603,12 +604,40 @@ body {
   letter-spacing: 0.05em;
 }
 
+.powered-badge {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 40;
+  pointer-events: none;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(21, 26, 36, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--border-strong);
+  color: var(--text-muted);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.powered-badge span {
+  color: var(--accent);
+  font-weight: 700;
+}
+
 @media (max-width: 740px) {
   .day-tabs {
     grid-template-columns: 1fr;
   }
   .exercise-grid {
     grid-template-columns: 1fr;
+  }
+  .powered-badge {
+    right: 12px;
+    bottom: 12px;
+    font-size: 0.72rem;
   }
 }
   </style>
@@ -671,6 +700,8 @@ body {
       </div>
     </div>
   </div>
+
+  <div class="powered-badge">Powered by <span>Malix Rahym</span></div>
 
   <script>
 window.GYM_PLAN = [
